@@ -152,6 +152,8 @@ export default function Login() {
             <TouchableOpacity
               style={styles.eyeIcon}
               onPress={() => setShowPassword(!showPassword)}
+              accessibilityRole="button"
+              accessibilityLabel={showPassword ? "إخفاء كلمة المرور" : "إظهار كلمة المرور"}
             >
               <Icon
                 name={showPassword ? "eye-off" : "eye"}
